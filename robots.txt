@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abhishekgavande11.github.io/gymmerx-releases/sitemap.xml
