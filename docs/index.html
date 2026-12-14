@@ -142,11 +142,34 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center}
 footer nav{display:flex;gap:22px;margin-left:auto}
 footer a:hover{color:var(--text)}
 .disc{width:100%;font-size:12.5px;color:#565b64}
+/* what's new */
+.new{padding:80px 0 20px}
+.newgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.nc{position:relative;padding:22px 22px 22px 70px;border-radius:18px;background:linear-gradient(180deg,rgba(214,255,61,.06),rgba(214,255,61,0) 60%),var(--card);border:1px solid var(--line)}
+.nc .ic{position:absolute;left:20px;top:22px;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--lime);color:#0c0d0f}
+.nc .ic svg{width:19px;height:19px}
+.nc h3{font-size:16.5px;letter-spacing:-.015em;margin-bottom:4px}
+.nc p{color:var(--muted);font-size:14.5px;line-height:1.55}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0c0d0f;background:var(--lime);padding:3px 8px;border-radius:6px;margin-left:8px;vertical-align:3px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px;max-width:560px}
+.stats div{font-size:13px;color:var(--dim);line-height:1.35}
+.stats b{display:block;font-size:26px;color:var(--text);letter-spacing:-.03em;font-weight:800}
+/* qr */
+.qr{display:flex;gap:16px;align-items:center;margin-top:26px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--bg2);max-width:420px}
+.qr img{width:84px;height:84px;border-radius:10px;background:#fff;padding:4px}
+.qr b{display:block;font-size:15px}
+.qr span{font-size:13.5px;color:var(--muted)}
+/* mobile sticky bar */
+.mbar{display:none}
+@media (max-width:820px){.qr{display:none}.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;transform:translateY(130%);transition:transform .3s}.mbar.show{transform:none}.mbar .btn-dl{width:100%;padding:15px}body{padding-bottom:20px}}
 /* reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media (max-width:980px){
+ .newgrid{grid-template-columns:1fr 1fr}
+
  .hero .wrap,.row{grid-template-columns:1fr;gap:40px}
  .row.flip .txt{order:0}
  .phones{height:520px;max-width:480px;margin:0 auto;width:100%}
@@ -161,7 +184,8 @@ footer a:hover{color:var(--text)}
 @media (max-width:600px){
  section{padding:70px 0}
  .hero{padding-top:40px}
- .grid,.hgrid,.steps{grid-template-columns:1fr}
+ .grid,.hgrid,.steps,.newgrid{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr);gap:18px}
  .phones{height:430px}
  .phone{width:200px;border-radius:32px;padding:7px}.phone img{border-radius:26px}
  .phones .p1{left:2%;top:40px}.phones .p2{right:2%}
@@ -188,27 +212,34 @@ footer a:hover{color:var(--text)}
 <header class="nav" id="nav">
  <div class="wrap">
   <a class="brand" href="#top" aria-label="GymmerX home"><svg><use href="#logo"/></svg>GymmerX</a>
-  <nav aria-label="Main"><a href="#features">Features</a><a href="#health">Health benefits</a><a href="#install">How to install</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Main"><a href="#new">What's new</a><a href="#features">Features</a><a href="#health">Health benefits</a><a href="#install">How to install</a><a href="#faq">FAQ</a></nav>
   <a class="btn btn-dl btn-sm dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Download APK</a>
  </div>
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero" id="download">
  <div class="wrap">
   <div>
    <div class="pill"><i></i>New: Version 1.9.0 · Free for Android</div>
-   <h1>Train smarter.<br><span class="lime">Lift with perfect form.</span></h1>
-   <p class="lead">GymmerX is your personal gym coach in your pocket. A clear weekly plan, a live camera coach that checks every rep, and simple diet tools, so you get the best results from every hour you train.</p>
+   <h1>Your personal gym coach.<br><span class="lime">Right in your pocket.</span></h1>
+   <p class="lead">GymmerX tells you what to train today, shows you how, checks your form live with your camera, suggests your next weight and plans your meals. Everything you need to build a fitter, healthier body, free.</p>
    <div class="cta">
     <a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Download APK for Android</a>
     <a class="btn btn-ghost" href="#features">See all features</a>
    </div>
    <div class="meta">
     <span><svg><use href="#check"/></svg>100% free</span>
-    <span><svg><use href="#check"/></svg>42 MB · Android 8.0+</span>
     <span><svg><use href="#check"/></svg>No ads</span>
+    <span><svg><use href="#check"/></svg>42 MB · Android 8.0+</span>
    </div>
+   <div class="stats">
+    <div><b>44+</b>exercises with animated demos</div>
+    <div><b>33</b>body points tracked live</div>
+    <div><b>2,000+</b>dishes the food AI knows</div>
+    <div><b>6 days</b>ready-made weekly plan</div>
+   </div>
+   <a class="qr" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk"><img src="assets/qr.svg" alt="QR code to download GymmerX" width="84" height="84"><span><b>On a computer?</b>Scan with your Android phone's camera to download GymmerX straight to your phone.</span></a>
   </div>
   <div class="phones" aria-hidden="true">
    <div class="phone p1"><img src="assets/screens/today.webp" alt="" width="540" height="1169"></div>
@@ -225,12 +256,31 @@ footer a:hover{color:var(--text)}
  </div>
 </section>
 
+<section class="new" id="new">
+ <div class="wrap">
+  <div class="center rv">
+   <div class="eyebrow">What's new in version 1.9.0</div>
+   <h2>Smarter training, every single session</h2>
+   <p class="sub">The biggest GymmerX update yet: a coach that adapts to your goal, your gym and your progress.</p>
+  </div>
+  <div class="newgrid">
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></div><h3>Exercise alternatives</h3><p>Machine busy or training at home? Swap any exercise for one that works the same muscles, in one tap.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".5"/></svg></div><h3>Guide for your goal</h3><p>Sets, reps, rest, tempo, breathing and effort, set for fat loss, muscle or strength.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><h3>Next-weight suggestions</h3><p>Sets fill in from last time and GymmerX tells you when to add weight, so you keep progressing.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></div><h3>Rest timer</h3><p>Runs between sets on every screen and alerts you when it's time for the next set.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></div><h3>Your expected results</h3><p>See how much muscle you can gain or fat you can lose, and a week-by-week timeline of your body changes.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>New GPS tracker</h3><p>Live route map, tracks with the screen off, and saves unfinished walks and runs.</p></div>
+  </div>
+  <div class="center rv" style="margin-top:34px"><a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Get version 1.9.0 free</a></div>
+ </div>
+</section>
+
 <section id="features">
  <div class="wrap">
   <div class="center rv">
    <div class="eyebrow">Everything you need</div>
-   <h2>One app for your whole fitness journey</h2>
-   <p class="sub">GymmerX replaces your notebook, your diet app, your running app and the friend who checks your form.</p>
+   <h2>Everything you need, in one app</h2>
+   <p class="sub">Your workout plan, form coach, training log, diet planner and run tracker, all working together.</p>
   </div>
 
   <div class="row rv">
@@ -246,7 +296,7 @@ footer a:hover{color:var(--text)}
 
   <div class="row flip rv">
    <div class="txt">
-    <div class="eyebrow">New in 1.9.0 · Smart training</div>
+    <div class="eyebrow">Smart training <span class="tag">New</span></div>
     <h3>A guide for every exercise, built for your goal</h3>
     <p>Every exercise tells you exactly how to train it for your goal: sets, reps, rest, tempo, breathing and effort, with a simple visual plan of your sets and rests. Machine taken or training at home? Pick from 2 to 4 alternatives that work the same muscles, and one tap puts the swap into your weekly plan.</p>
     <ul><li>Sets, reps, rest, tempo, breathing and effort for fat loss, muscle or strength</li><li>2–4 alternatives per exercise: dumbbell, machine, cable or bodyweight</li><li>22 new exercises, each with its own animated demo</li></ul>
@@ -256,7 +306,7 @@ footer a:hover{color:var(--text)}
 
   <div class="row rv">
    <div class="txt">
-    <div class="eyebrow">New in 1.9.0 · Smart logging</div>
+    <div class="eyebrow">Smart logging <span class="tag">New</span></div>
     <h3>Always know what to lift next</h3>
     <p>Your sets are filled in with last time's numbers, and GymmerX suggests your next weight so you keep getting stronger. A rest timer runs between sets on every screen and tells you when it's time to go again.</p>
     <ul><li>Sets prefilled from your last session</li><li>Suggested next weight for steady progressive overload</li><li>Personal records with estimated 1-rep max</li><li>Rest timer that works across the whole app and alerts you when rest is over</li></ul>
@@ -266,10 +316,10 @@ footer a:hover{color:var(--text)}
 
   <div class="row flip rv">
    <div class="txt">
-    <div class="eyebrow">New in 1.9.0 · Expected results</div>
+    <div class="eyebrow">Expected results <span class="tag">New</span></div>
     <h3>See where your training will take you</h3>
     <p>GymmerX estimates the results you can expect: muscle you can gain per month, in 6 months and in a year, or fat you can lose and how long it takes to reach your target weight. A week-by-week timeline shows how your body will change, so you stay motivated.</p>
-    <ul><li>Muscle gain or fat loss estimate based on your profile and experience</li><li>Time to reach your target weight</li><li>Week-by-week timeline of body changes</li><li>Clearly marked as an estimate: real results depend on you</li></ul>
+    <ul><li>Muscle gain or fat loss estimate based on your profile and experience</li><li>Time to reach your target weight</li><li>Week-by-week timeline of body changes</li><li>Based on your profile, your goal and your training experience</li></ul>
    </div>
    <div class="vis"><div class="phone"><img src="assets/screens/results.webp" alt="Expected results with fat loss estimate and timeline" width="540" height="1169"></div></div>
   </div>
@@ -376,6 +426,8 @@ footer a:hover{color:var(--text)}
  </div>
 </section>
 
+<section style="padding:0 0 10px"><div class="wrap center rv" style="padding-top:70px"><h2 style="margin:0 auto 12px">Ready to train smarter?</h2><p class="sub" style="margin:0 auto 26px">Join GymmerX free. It takes one minute to install.</p><a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Download APK for Android</a></div></section>
+
 <section id="install">
  <div class="wrap">
   <div class="center rv">
@@ -420,19 +472,21 @@ footer a:hover{color:var(--text)}
 </section>
 </main>
 
+<div class="mbar" id="mbar"><a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Download GymmerX free</a></div>
+
 <footer>
  <div class="wrap">
   <a class="brand" href="#top"><svg><use href="#logo"/></svg>GymmerX</a>
   <span>© 2026 Abhishek Manoj Gavande</span>
   <nav><a href="privacy.html">Privacy Policy</a><a href="delete-account.html">Delete account</a><a href="#install">Install help</a></nav>
-  <p class="disc">GymmerX gives general fitness and nutrition guidance, not medical advice. Talk to a doctor before starting a new exercise or diet program. Calorie estimates from photos can be off by 20–30%.</p>
+  <p class="disc">GymmerX plans and coaches your workouts and suggests nutrition to help you reach your fitness goals. If you have an injury or a medical condition, check with your doctor before starting a new training or diet plan.</p>
  </div>
 </footer>
 
 <script>
 (function(){
  var nav=document.getElementById('nav');
- addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>8)},{passive:true});
+ var mbar=document.getElementById('mbar');addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>8);mbar.classList.toggle('show',scrollY>650&&(innerHeight+scrollY)<document.body.scrollHeight-260)},{passive:true});
  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
  document.querySelectorAll('.dl').forEach(function(a){a.addEventListener('click',function(){try{if(window.gtag)gtag('event','apk_download')}catch(e){}})});
