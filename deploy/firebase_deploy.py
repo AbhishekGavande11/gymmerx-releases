@@ -40,7 +40,8 @@ for d, _, names in os.walk(ROOT):
         gz = gzip.compress(b, mtime=0)
         files[rel] = (hashlib.sha256(gz).hexdigest(), gz)
 v = call('POST', f'{API}sites/{site}/versions', {'config': {'headers': [
-    {'glob': '/assets/**', 'headers': {'Cache-Control': 'public, max-age=604800'}}]}})
+    {'glob': '/assets/**', 'headers': {'Cache-Control': 'public, max-age=604800'}},
+    {'glob': '/admin/**', 'headers': {'Cache-Control': 'no-cache', 'X-Robots-Tag': 'noindex, nofollow'}}]}})
 if '_error' in v: sys.exit(f'create version failed: {v}')
 pf = call('POST', f"{API}{v['name']}:populateFiles", {'files': {k: h for k, (h, _) in files.items()}})
 if '_error' in pf: sys.exit(f'populate failed: {pf}')
