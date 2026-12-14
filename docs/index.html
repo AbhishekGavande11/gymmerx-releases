@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>GymmerX – Workout Planner, AI Form Coach &amp; Diet Tracker for Android</title>
-<meta name="description" content="GymmerX is a free Android fitness app: a Mon–Sat workout plan with exercise animations and alternatives, a live camera form coach that measures your form in degrees and inches, muscle map, smart logging with rest timer, expected results, GPS walk and run tracking, AI food scanner, diet, BMI, water and streaks. Download the APK.">
+<meta name="description" content="GymmerX is a free Android fitness app: gym or home workout plans for every age with exercise animations and alternatives, guided workouts, a live camera form coach that measures your form in degrees and inches, muscle map, smart logging with rest timer, expected results, GPS walk and run tracking, meal plans in grams, drinks guide, AI food scanner, BMI and streaks. Download the APK.">
 <meta name="keywords" content="GymmerX, gym app, workout tracker, form coach, AI fitness app, pose correction, diet tracker, calorie counter, BMI, Android APK, India">
 <meta name="theme-color" content="#0c0d0f">
 <meta name="author" content="Abhishek Manoj Gavande">
@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="Free Android fitness app with a live camera form coach, workout plan, muscle map, GPS tracking and AI diet tools.">
 <meta name="twitter:image" content="https://abhishekgavande11.github.io/gymmerx-releases/og-image.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GymmerX","operatingSystem":"Android 8.0 or later","applicationCategory":"HealthApplication","softwareVersion":"1.9.0","fileSize":"42 MB","downloadUrl":"https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk","url":"https://abhishekgavande11.github.io/gymmerx-releases/","image":"https://abhishekgavande11.github.io/gymmerx-releases/icon-512.png","description":"Workout planner with exercise animations, live camera form coach, muscle map, GPS walk and run tracking, AI food scanner, diet, BMI, water tracker, streaks and reminders.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Abhishek Manoj Gavande"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GymmerX","operatingSystem":"Android 8.0 or later","applicationCategory":"HealthApplication","softwareVersion":"1.10.0","fileSize":"42 MB","downloadUrl":"https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk","url":"https://abhishekgavande11.github.io/gymmerx-releases/","image":"https://abhishekgavande11.github.io/gymmerx-releases/icon-512.png","description":"Workout planner with exercise animations, live camera form coach, muscle map, GPS walk and run tracking, AI food scanner, diet, BMI, water tracker, streaks and reminders.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Abhishek Manoj Gavande"}}
 </script>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -144,7 +144,7 @@ footer a:hover{color:var(--text)}
 .disc{width:100%;font-size:12.5px;color:#565b64}
 /* what's new */
 .new{padding:80px 0 20px}
-.newgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.newgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
 .nc{position:relative;padding:22px 22px 22px 70px;border-radius:18px;background:linear-gradient(180deg,rgba(214,255,61,.06),rgba(214,255,61,0) 60%),var(--card);border:1px solid var(--line)}
 .nc .ic{position:absolute;left:20px;top:22px;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--lime);color:#0c0d0f}
 .nc .ic svg{width:19px;height:19px}
@@ -221,9 +221,9 @@ footer a:hover{color:var(--text)}
 <section class="hero" id="download">
  <div class="wrap">
   <div>
-   <div class="pill"><i></i>New: Version 1.9.0 · Free for Android</div>
+   <div class="pill"><i></i>New: Version 1.10.0 · Free for Android</div>
    <h1>Your personal gym coach.<br><span class="lime">Right in your pocket.</span></h1>
-   <p class="lead">GymmerX tells you what to train today, shows you how, checks your form live with your camera, suggests your next weight and plans your meals. Everything you need to build a fitter, healthier body, free.</p>
+   <p class="lead">At the gym or at home, at any age. GymmerX tells you what to train today, shows you how, checks your form live with your camera, and tells you exactly what to eat and drink. Everything you need for a fitter, healthier body, free.</p>
    <div class="cta">
     <a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Download APK for Android</a>
     <a class="btn btn-ghost" href="#features">See all features</a>
@@ -234,10 +234,10 @@ footer a:hover{color:var(--text)}
     <span><svg><use href="#check"/></svg>42 MB · Android 8.0+</span>
    </div>
    <div class="stats">
-    <div><b>44+</b>exercises with animated demos</div>
+    <div><b>60+</b>exercises with animated demos</div>
     <div><b>33</b>body points tracked live</div>
     <div><b>2,000+</b>dishes the food AI knows</div>
-    <div><b>6 days</b>ready-made weekly plan</div>
+    <div><b>Gym or home</b>plans for every age</div>
    </div>
    <a class="qr" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk"><img src="assets/qr.svg" alt="QR code to download GymmerX" width="84" height="84"><span><b>On a computer?</b>Scan with your Android phone's camera to download GymmerX straight to your phone.</span></a>
   </div>
@@ -259,19 +259,21 @@ footer a:hover{color:var(--text)}
 <section class="new" id="new">
  <div class="wrap">
   <div class="center rv">
-   <div class="eyebrow">What's new in version 1.9.0</div>
-   <h2>Smarter training, every single session</h2>
-   <p class="sub">The biggest GymmerX update yet: a coach that adapts to your goal, your gym and your progress.</p>
+   <div class="eyebrow">What's new in version 1.10.0</div>
+   <h2>Built for every body, at the gym or at home</h2>
+   <p class="sub">Version 1.10.0 brings home workouts for every age, alternatives for every exercise, guided workouts, expert nutrition and a route planner.</p>
   </div>
   <div class="newgrid">
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></div><h3>Exercise alternatives</h3><p>Machine busy or training at home? Swap any exercise for one that works the same muscles, in one tap.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".5"/></svg></div><h3>Guide for your goal</h3><p>Sets, reps, rest, tempo, breathing and effort, set for fat loss, muscle or strength.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><h3>Next-weight suggestions</h3><p>Sets fill in from last time and GymmerX tells you when to add weight, so you keep progressing.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></div><h3>Rest timer</h3><p>Runs between sets on every screen and alerts you when it's time for the next set.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></div><h3>Your expected results</h3><p>See how much muscle you can gain or fat you can lose, and a week-by-week timeline of your body changes.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>New GPS tracker</h3><p>Live route map, tracks with the screen off, and saves unfinished walks and runs.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg></div><h3>Gym or home</h3><p>Choose your plan: gym, or home with no equipment. Gentle level for 50+ and beginners.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></div><h3>Alternatives everywhere</h3><p>Machine busy? Every exercise has swaps, and missing equipment is replaced automatically.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10a3 3 0 013 3v13H7a3 3 0 01-3-3zM17 7h3v13h-3"/></svg></div><h3>Exercise library</h3><p>60+ exercises sorted by muscle, each with an animated demo.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></div><h3>Guided workouts</h3><p>One exercise at a time with clearer demos, rest timer and a summary of your records.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg></div><h3>Route planner</h3><p>Tap points on the map to see km, time, calories and steps before you walk or run.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></div><h3>Clearer GPS tracking</h3><p>Big, simple numbers while you move, and the route map now shows on every phone.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8a2 2 0 002 2v8M11 3v6M3 3v6a4 4 0 004 4M17 3c-2 2-3 5-3 8h3v10"/></svg></div><h3>Meal plans in grams</h3><p>Exactly what to eat and how much, with protein, carbs and fat for every food.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7C9 7 6 10 6 14a6 6 0 0012 0c0-4-3-7-6-11.3z"/></svg></div><h3>Drinks guide</h3><p>Water, ORS, coconut water, buttermilk and more: what each gives and when to drink it.</p></div>
   </div>
-  <div class="center rv" style="margin-top:34px"><a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Get version 1.9.0 free</a></div>
+  <div class="center rv" style="margin-top:34px"><a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Get version 1.10.0 free</a></div>
  </div>
 </section>
 
@@ -279,51 +281,49 @@ footer a:hover{color:var(--text)}
  <div class="wrap">
   <div class="center rv">
    <div class="eyebrow">Everything you need</div>
-   <h2>Everything you need, in one app</h2>
+   <h2>Everything you need, explained</h2>
    <p class="sub">Your workout plan, form coach, training log, diet planner and run tracker, all working together.</p>
   </div>
 
   <div class="row rv">
    <div class="txt">
-    <div class="eyebrow">Workout plan</div>
-    <h3>A clear Monday to Saturday plan, with moving demos</h3>
-    <p>Open the app and you know exactly what to train today. Every exercise has an animated demo, the sets, reps and rest time, step-by-step technique and the common mistakes to avoid.</p>
-    <ul><li>Chest, back, legs, shoulders and arms split, Sunday for recovery</li><li>Animated demo for every exercise, highlighting the working muscles</li><li>Machine busy or training at home? Swap to an alternative with one tap</li><li>Mark each day Followed or Not followed</li></ul>
+    <div class="eyebrow">Gym or home <span class="tag">New</span></div>
+    <h3>Train at the gym or at home, your choice</h3>
+    <p>When you set up GymmerX, choose <b>I go to a gym</b> or <b>No gym, at home</b>. Home plans need no equipment, just a chair, a wall, the floor and water bottles. Pick <b>Gentle</b> for joint-friendly moves if you are 50+ or just starting, or <b>Active</b> for a tougher home workout.</p>
+    <ul><li>Gym plan built around the equipment your gym actually has</li><li>Home plan with no equipment, made for any age</li><li>Gentle level for 50+ and beginners: chair support, balance work and brisk walks</li><li>A clear Monday to Saturday plan, Sunday for recovery</li></ul>
    </div>
-   <div class="vis"><div class="phone small"><img src="assets/screens/plan.webp" alt="GymmerX weekly training plan screen" width="540" height="1169"></div><div class="phone"><img src="assets/screens/ex.webp" alt="Back squat exercise with animated demo" loading="lazy" width="540" height="1169"></div></div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/homeplan.webp" alt="Home training plan with Gentle level for 50+" width="540" height="1169"></div><div class="phone"><img src="assets/screens/plan.webp" alt="Gym training plan with equipment choices" width="540" height="1169"></div></div>
   </div>
-
 
   <div class="row flip rv">
    <div class="txt">
-    <div class="eyebrow">Smart training <span class="tag">New</span></div>
-    <h3>A guide for every exercise, built for your goal</h3>
-    <p>Every exercise tells you exactly how to train it for your goal: sets, reps, rest, tempo, breathing and effort, with a simple visual plan of your sets and rests. Machine taken or training at home? Pick from 2 to 4 alternatives that work the same muscles, and one tap puts the swap into your weekly plan.</p>
-    <ul><li>Sets, reps, rest, tempo, breathing and effort for fat loss, muscle or strength</li><li>2–4 alternatives per exercise: dumbbell, machine, cable or bodyweight</li><li>22 new exercises, each with its own animated demo</li></ul>
+    <div class="eyebrow">Exercise library &amp; alternatives <span class="tag">New</span></div>
+    <h3>Machine busy? There is always another way</h3>
+    <p>Every exercise lists alternatives that work the same muscles, with a dumbbell, a machine, a cable or just your body weight. Tap <b>Use</b> and it goes into your weekly plan. If your gym doesn't have some equipment, GymmerX swaps those exercises for you automatically. Browse the full library by muscle: chest, back, shoulders, arms, legs, glutes and core.</p>
+    <ul><li>60+ exercises, each with its own animated demo</li><li>Alternatives for every exercise, marked easy, medium or hard</li><li>Filter by what you can do: gym or home</li><li>Automatic swaps for equipment your gym is missing</li></ul>
    </div>
-   <div class="vis"><div class="phone small"><img src="assets/screens/alternatives.webp" alt="Exercise alternatives with one-tap swap" width="540" height="1169"></div><div class="phone"><img src="assets/screens/guide.webp" alt="Exercise guide with sets, reps, rest and tempo for your goal" width="540" height="1169"></div></div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/alternatives.webp" alt="Exercise alternatives with one-tap swap" width="540" height="1169"></div><div class="phone"><img src="assets/screens/library.webp" alt="Exercise library by muscle" width="540" height="1169"></div></div>
   </div>
 
   <div class="row rv">
    <div class="txt">
-    <div class="eyebrow">Smart logging <span class="tag">New</span></div>
-    <h3>Always know what to lift next</h3>
-    <p>Your sets are filled in with last time's numbers, and GymmerX suggests your next weight so you keep getting stronger. A rest timer runs between sets on every screen and tells you when it's time to go again.</p>
-    <ul><li>Sets prefilled from your last session</li><li>Suggested next weight for steady progressive overload</li><li>Personal records with estimated 1-rep max</li><li>Rest timer that works across the whole app and alerts you when rest is over</li></ul>
+    <div class="eyebrow">Guided workouts <span class="tag">New</span></div>
+    <h3>Clear demos and one exercise at a time</h3>
+    <p>Each demo now shows the <b>Start</b> and <b>Finish</b> positions with arrows for the movement, plus simple numbered steps, so anyone can understand how to do it. Press <b>Start this workout</b> and GymmerX guides you one exercise at a time: log your sets, rest with the timer, and see a summary with your new personal records at the end.</p>
+    <ul><li>Start and finish positions with movement arrows</li><li>Today's target weight and reps on screen</li><li>Rest timer between sets</li><li>Workout summary with personal records</li></ul>
    </div>
-   <div class="vis"><div class="phone"><img src="assets/screens/logging.webp" alt="Personal records with estimated 1-rep max and recent sessions" width="540" height="1169"></div></div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/howto.webp" alt="Exercise demo with start and finish steps" width="540" height="1169"></div><div class="phone"><img src="assets/screens/workout.webp" alt="Guided workout mode, one exercise at a time" width="540" height="1169"></div></div>
   </div>
 
   <div class="row flip rv">
    <div class="txt">
-    <div class="eyebrow">Expected results <span class="tag">New</span></div>
-    <h3>See where your training will take you</h3>
-    <p>GymmerX estimates the results you can expect: muscle you can gain per month, in 6 months and in a year, or fat you can lose and how long it takes to reach your target weight. A week-by-week timeline shows how your body will change, so you stay motivated.</p>
-    <ul><li>Muscle gain or fat loss estimate based on your profile and experience</li><li>Time to reach your target weight</li><li>Week-by-week timeline of body changes</li><li>Based on your profile, your goal and your training experience</li></ul>
+    <div class="eyebrow">Goal-based guide &amp; smart logging</div>
+    <h3>Always know how to train and what to lift next</h3>
+    <p>Every exercise tells you exactly how to train it for your goal: sets, reps, rest, tempo, breathing and effort. Your sets fill in from last time, and GymmerX suggests your next weight so you keep getting stronger.</p>
+    <ul><li>Sets, reps, rest and tempo for fat loss, muscle or strength</li><li>Suggested next weight for steady progress</li><li>Personal records with estimated 1-rep max</li></ul>
    </div>
-   <div class="vis"><div class="phone"><img src="assets/screens/results.webp" alt="Expected results with fat loss estimate and timeline" width="540" height="1169"></div></div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/guide.webp" alt="Exercise guide for your goal" width="540" height="1169"></div><div class="phone"><img src="assets/screens/logging.webp" alt="Personal records and recent sessions" width="540" height="1169"></div></div>
   </div>
-
   <div class="row rv">
    <div class="txt">
     <div class="eyebrow">Live Form Coach</div>
@@ -367,26 +367,46 @@ footer a:hover{color:var(--text)}
    <div class="vis"><div class="phone"><img src="assets/screens/progress.webp" alt="Progress screen with full body muscle map" width="540" height="1169"></div></div>
   </div>
 
+
   <div class="row rv">
    <div class="txt">
-    <div class="eyebrow">Nutrition</div>
-    <h3>Point your camera at a plate, get the calories</h3>
-    <p>The food scanner recognises your meal and estimates calories, protein, carbs and fat. It uses Google Gemini AI when you are online and a built-in AI model when you are offline, covering more than 2,000 dishes including Indian food.</p>
-    <ul><li>Daily calorie ring and protein, carbs and fat targets for your goal</li><li>Veg, egg and non-veg diet guidance for weight gain or loss</li><li>Search 300+ dishes with portion sizes or add food manually</li><li>Water tracker with a daily goal</li></ul>
+    <div class="eyebrow">Expected results</div>
+    <h3>See where your training will take you</h3>
+    <p>GymmerX estimates the muscle you can gain per month, in 6 months and in a year, or the fat you can lose and how long it takes to reach your target weight. A week-by-week timeline shows how your body will change, so you stay motivated.</p>
+    <ul><li>Muscle gain or fat loss estimate based on your profile and experience</li><li>Time to reach your target weight</li><li>Week-by-week timeline of body changes</li></ul>
    </div>
-   <div class="vis"><div class="phone small"><img src="assets/screens/food.webp" alt="Meal scanner camera screen" width="540" height="1169"></div><div class="phone"><img src="assets/screens/nutrition.webp" alt="Nutrition screen with calorie ring and meals" loading="lazy" width="540" height="1169"></div></div>
+   <div class="vis"><div class="phone"><img src="assets/screens/results.webp" alt="Expected results with fat loss estimate and timeline" width="540" height="1169"></div></div>
   </div>
 
   <div class="row flip rv">
    <div class="txt">
-    <div class="eyebrow">Walk &amp; run</div>
-    <h3>GPS tracking with your route on a map</h3>
-    <p>Record walks and runs with distance, pace, steps and calories. See your position before you start, watch your route draw live on the map, and keep tracking with the screen off. If your phone closes the app, your unfinished workout is saved.</p>
-    <ul><li>Live route map, per-km splits, pace and calories</li><li>Accurate GPS with smoothing, works with the screen off</li><li>Unfinished walks and runs are saved, never lost</li><li>Connect your smartwatch through Health Connect for steps, heart rate and sleep</li></ul>
+    <div class="eyebrow">Expert nutrition <span class="tag">New</span></div>
+    <h3>Know exactly what to eat, in grams</h3>
+    <p>GymmerX builds a daily meal plan for your goal and your diet (veg, egg or non-veg), with every food sized in grams and its protein, carbs, fat and calories. Choose between options for each meal, then tap <b>I ate this</b> to log it. The food guide shows the best foods per 100 g, so you know what gives you the most protein for the fewest calories.</p>
+    <ul><li>Daily calories, protein, carbs, fat and fibre targets for your goal</li><li>Breakfast, lunch, snack and dinner options sized in grams</li><li>Food guide: protein, carbs and fat per 100 g, with smart swaps</li><li>Meal scanner with Google Gemini AI and an offline AI, now with portion sizes</li></ul>
    </div>
-   <div class="vis"><div class="phone small"><img src="assets/screens/track.webp" alt="Walk and run tracker" width="540" height="1169"></div><div class="phone"><img src="assets/screens/activity.webp" alt="Activity screen with steps and runs" loading="lazy" width="540" height="1169"></div></div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/foods.webp" alt="Food guide with protein, carbs and fat per 100 g" width="540" height="1169"></div><div class="phone"><img src="assets/screens/mealplan.webp" alt="Meal plan sized in grams" width="540" height="1169"></div></div>
   </div>
 
+  <div class="row rv">
+   <div class="txt">
+    <div class="eyebrow">Drinks guide <span class="tag">New</span></div>
+    <h3>Water, ORS, coconut water and more</h3>
+    <p>Learn what each drink gives you and when to drink it: calories, sugar, sodium and potassium per glass. Know when plain water is best and when ORS, coconut water or buttermilk help you recover, like after a long run or on a hot day. Log every glass and reach your daily fluid goal.</p>
+    <ul><li>Daily fluid target based on your body and activity</li><li>Water, ORS, coconut water, buttermilk, lemon water, sattu and more</li><li>What each drink gives and the best time to drink it</li></ul>
+   </div>
+   <div class="vis"><div class="phone"><img src="assets/screens/drinks.webp" alt="Drinks guide with water, ORS and coconut water" width="540" height="1169"></div></div>
+  </div>
+
+  <div class="row flip rv">
+   <div class="txt">
+    <div class="eyebrow">Walk &amp; run <span class="tag">New</span></div>
+    <h3>GPS tracking and a route planner</h3>
+    <p>A clearer tracking screen with big numbers for time, distance, pace, calories and steps. Plan a route before you go: tap points on the map and GymmerX tells you the distance, time, calories and steps, then follow it live. Tracking keeps going with the screen off, and unfinished walks are saved.</p>
+    <ul><li>Route planner: tap the map to see km, time, calories and steps</li><li>Live route map with per-km splits</li><li>Works with the screen off, never loses a workout</li><li>Connect your smartwatch through Health Connect</li></ul>
+   </div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/activity.webp" alt="Activity screen with walks and runs" width="540" height="1169"></div><div class="phone"><img src="assets/screens/track.webp" alt="GPS walk and run tracker" width="540" height="1169"></div></div>
+  </div>
   <div class="row rv">
    <div class="txt">
     <div class="eyebrow">Body analysis</div>
@@ -441,7 +461,7 @@ footer a:hover{color:var(--text)}
    <div class="step rv"><h3>Allow the install</h3><p>If Android says installing apps from this source is blocked, tap <b>Settings</b>, turn on <b>Allow from this source</b>, then go back.</p></div>
    <div class="step rv"><h3>Install &amp; sign up</h3><p>Tap <b>Install</b>, open GymmerX and create your free account with your email.</p></div>
   </div>
-  <div class="note rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><div>If Google Play Protect shows a warning, tap <b>More details</b> and then <b>Install anyway</b>. This appears for apps that are not from the Play Store yet. GymmerX is signed by its developer and updates install over the old version, keeping your data.<br><span style="display:block;margin-top:8px">Version 1.9.0 · SHA-256 <code>99b8d5e3d16514fdcd51bc57eaa65712e6d29d9c7c694a96f407a772b1f43ddf</code></span></div></div>
+  <div class="note rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><div>If Google Play Protect shows a warning, tap <b>More details</b> and then <b>Install anyway</b>. This appears for apps that are not from the Play Store yet. GymmerX is signed by its developer and updates install over the old version, keeping your data.<br><span style="display:block;margin-top:8px">Version 1.10.0 · SHA-256 <code>c2be34f9ee55a0171b1d498dc9b79028f5b478ed185cc592071127ec3146c8cc</code></span></div></div>
  </div>
 </section>
 
@@ -450,6 +470,8 @@ footer a:hover{color:var(--text)}
   <div class="center rv"><div class="eyebrow">FAQ</div><h2>Questions, answered</h2></div>
   <div class="faq">
    <details><summary>Is GymmerX free?</summary><p>Yes. GymmerX is free to download and use, with no ads.</p></details>
+   <details><summary>Can I use GymmerX without a gym?</summary><p>Yes. Choose <b>No gym, at home</b> when you set up. You get a full weekly plan that needs no equipment, only a chair, a wall, the floor and water bottles.</p></details>
+   <details><summary>Is GymmerX suitable for people over 50?</summary><p>Yes. The <b>Gentle</b> home level uses joint-friendly moves with chair support, balance training and brisk walks, with nutrition and drinks guidance for weight gain or weight loss.</p></details>
    <details><summary>Why is it not on the Play Store?</summary><p>GymmerX is coming to Google Play soon. Until then you can install the same app directly from this website. When it reaches the Play Store, your account and data carry over.</p></details>
    <details><summary>Which phones does it work on?</summary><p>Any Android phone with Android 8.0 or newer. The Form Coach works best on phones from the last few years. An iPhone version is planned.</p></details>
    <details><summary>Is my camera video uploaded anywhere?</summary><p>No. The Form Coach runs fully on your phone. Video is never recorded or uploaded. Only your workout results are saved to your account.</p></details>
@@ -466,7 +488,7 @@ footer a:hover{color:var(--text)}
    <h2>Start training the right way today</h2>
    <p class="sub">Download GymmerX free and get your plan, your coach and your diet in one app.</p>
    <a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#dl"/></svg>Download APK for Android</a>
-   <div class="meta"><span>Version 1.9.0</span><span>42 MB</span><span>Android 8.0+</span></div>
+   <div class="meta"><span>Version 1.10.0</span><span>42 MB</span><span>Android 8.0+</span></div>
   </div>
  </div>
 </section>
