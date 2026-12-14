@@ -196,6 +196,54 @@ footer a:hover{color:var(--text)}
  footer nav{margin-left:0}
  .chip{font-size:11px;padding:6px 9px}
 }
+
+/* ===== premium theme ===== */
+:root{--bg:#0a0b0d;--bg2:#0f1114;--card:#121418;--line:rgba(255,255,255,.08);--text:#f5f5f4;--muted:#a1a1aa;--dim:#71717a;--r:16px}
+body{letter-spacing:-.005em}
+.brand{font-weight:700;letter-spacing:-.03em}
+.btn{font-weight:600;border-radius:12px}
+.btn-dl{box-shadow:none;padding:16px 26px;font-size:16px}
+.btn-dl:hover{box-shadow:0 0 0 4px rgba(214,255,61,.12);background:#dcff5c}
+.btn-sm{padding:9px 16px;font-size:14px;border-radius:10px}
+.btn-ghost{border-radius:12px;padding:16px 22px;border-color:rgba(255,255,255,.14)}
+.hero{padding:88px 0 56px}
+.hero:before{background:radial-gradient(900px 500px at 75% 20%,rgba(255,255,255,.045),transparent 70%);}
+.pill{color:var(--muted);background:transparent;border:1px solid var(--line);font-weight:500;letter-spacing:.01em}
+.pill i{background:var(--lime);box-shadow:none;width:6px;height:6px}
+h1{font-weight:650;letter-spacing:-.05em;line-height:1.02;font-size:clamp(38px,5.2vw,62px)}
+h1 .soft{color:#8b8b93}
+h2{font-weight:650;letter-spacing:-.04em}
+.row h3{font-weight:650;letter-spacing:-.035em}
+.eyebrow{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.16em}
+.eyebrow:before{content:"";display:inline-block;width:18px;height:1px;background:var(--lime);vertical-align:middle;margin-right:10px}
+.center .eyebrow:before{display:none}
+.tag{background:transparent;color:var(--lime);border:1px solid rgba(214,255,61,.4);font-weight:600;letter-spacing:.1em;padding:2px 7px;border-radius:5px}
+.meta svg{color:var(--muted)}
+.stats{border-top:1px solid var(--line);padding-top:22px;margin-top:30px}
+.stats b{font-weight:600;font-size:24px}
+.qr{border-radius:14px;background:transparent}
+.phone{border-radius:36px;padding:7px;background:#1b1d21;box-shadow:0 30px 60px -25px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,255,255,.07)}
+.phone img{border-radius:30px}
+.phones .p1{transform:none;top:60px}
+.phones .p2{transform:none}
+.strip{background:transparent}
+.strip svg{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:10px}
+.vis:before{display:none}
+.card,.hcard,.step,.nc{border-radius:var(--r);background:var(--card)}
+.card .ic{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:12px}
+.card:hover{transform:none;border-color:rgba(255,255,255,.16)}
+.nc{background:var(--card)}
+.nc .ic{background:transparent;border:1px solid var(--line);color:var(--lime);border-radius:10px}
+.hcard .n{color:var(--dim);font-weight:600}
+.step:before{background:transparent;border:1px solid var(--line);color:var(--text);font-weight:600}
+.row li:before{background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d6ff3d' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat;border:1px solid var(--line)}
+.final .box{background:linear-gradient(180deg,#14161a,#0f1114);border-radius:24px}
+.coachvis{border-radius:24px;background:#0f1114}
+.chip{border-radius:8px;font-weight:600;background:rgba(10,11,13,.9)}
+.chip b{color:var(--text)}
+.chip.warn b{color:#f5b14c}
+summary:after{color:var(--muted);font-weight:200}
+@media (max-width:600px){.phones .p1{top:50px}}
 </style>
 </head>
 <body>
@@ -222,7 +270,7 @@ footer a:hover{color:var(--text)}
  <div class="wrap">
   <div>
    <div class="pill"><i></i>New: Version 1.10.0 · Free for Android</div>
-   <h1>Your personal gym coach.<br><span class="lime">Right in your pocket.</span></h1>
+   <h1>Your personal gym coach.<br><span class="soft">Right in your pocket.</span></h1>
    <p class="lead">At the gym or at home, at any age. GymmerX tells you what to train today, shows you how, checks your form live with your camera, and tells you exactly what to eat and drink. Everything you need for a fitter, healthier body, free.</p>
    <div class="cta">
     <a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Download APK for Android</a>
@@ -237,7 +285,7 @@ footer a:hover{color:var(--text)}
     <div><b>60+</b>exercises with animated demos</div>
     <div><b>33</b>body points tracked live</div>
     <div><b>2,000+</b>dishes the food AI knows</div>
-    <div><b>Gym or home</b>plans for every age</div>
+    <div><b>2 plans</b>gym or home, for every age</div>
    </div>
    <a class="qr" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk"><img src="assets/qr.svg" alt="QR code to download GymmerX" width="84" height="84"><span><b>On a computer?</b>Scan with your Android phone's camera to download GymmerX straight to your phone.</span></a>
   </div>
@@ -334,25 +382,25 @@ footer a:hover{color:var(--text)}
    <div class="vis">
     <div class="coachvis" role="img" aria-label="Illustration of the Form Coach measuring a squat">
      <svg viewBox="0 0 440 475" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <defs><radialGradient id="g1" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#d6ff3d" stop-opacity=".12"/><stop offset="1" stop-color="#d6ff3d" stop-opacity="0"/></radialGradient></defs>
+      <defs><radialGradient id="g1" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#d6ff3d" stop-opacity="0"/></radialGradient></defs>
       <rect width="440" height="475" fill="url(#g1)"/>
       <line x1="40" y1="420" x2="400" y2="420" stroke="#2a2e35" stroke-width="2"/>
-      <g stroke="#d6ff3d" stroke-width="7">
+      <g stroke="#e7e7e9" stroke-width="5" opacity=".9">
        <path d="M206 112 L236 214"/><path d="M236 214 L170 262"/><path d="M170 262 L200 410"/><path d="M236 214 L292 270"/><path d="M292 270 L262 412"/>
        <path d="M206 112 L268 150 L314 128"/><path d="M206 112 L150 140 L120 112"/>
       </g>
-      <circle cx="196" cy="74" r="25" stroke="#d6ff3d" stroke-width="6"/>
-      <g fill="#0c0d0f" stroke="#d6ff3d" stroke-width="3.5">
+      <circle cx="196" cy="74" r="22" stroke="#e7e7e9" stroke-width="4.5"/>
+      <g fill="#0a0b0d" stroke="#a1a1aa" stroke-width="3">
        <circle cx="206" cy="112" r="7"/><circle cx="236" cy="214" r="7"/><circle cx="170" cy="262" r="7"/><circle cx="292" cy="270" r="7"/><circle cx="200" cy="410" r="7"/><circle cx="262" cy="412" r="7"/><circle cx="268" cy="150" r="7"/><circle cx="150" cy="140" r="7"/>
       </g>
-      <path d="M194 245 A30 30 0 0 1 178 290" stroke="#fff" stroke-width="3" stroke-dasharray="4 5"/>
+      <path d="M196 246 A32 32 0 0 1 178 292" stroke="#d6ff3d" stroke-width="3"/><circle cx="170" cy="262" r="9" fill="#d6ff3d" stroke="none"/>
       <path d="M300 300 L320 300" stroke="#ffb547" stroke-width="3"/><path d="M262 300 L282 300" stroke="#ffb547" stroke-width="3"/>
      </svg>
      <div class="chip" style="left:20px;top:22px">Reps <b>8</b></div>
      <div class="chip" style="right:20px;top:22px">Form score <b>92</b></div>
      <div class="chip" style="left:24px;top:238px">Knee angle <b>91°</b></div>
      <div class="chip warn" style="right:18px;top:318px">Knee caving <b>1.2 in</b></div>
-     <div class="chip" style="left:50%;transform:translateX(-50%);bottom:18px;white-space:nowrap">“Push your knees out”</div>
+     <div class="chip" style="left:50%;transform:translateX(-50%);bottom:18px;white-space:nowrap">Cue: push your knees out</div>
     </div>
    </div>
   </div>
