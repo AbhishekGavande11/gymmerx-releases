@@ -1,9 +1,9 @@
-# GymmerX
+# LiftGenie (formerly GymmerX)
 
-Official download site for **GymmerX**, the Android workout planner, live camera form coach and diet tracker.
+Official download site for **LiftGenie**, the Android workout planner, live camera form coach and diet tracker.
 
-**Download:** https://abhishekgavande11.github.io/gymmerx-releases/
+**Download:** https://liftgenie.web.app/
 
-- Latest APK: [`GymmerX.apk`](https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk) (version 1.11.0, Android 8.0+)
-- SHA-256: `50446c229c592f4bf51e06774b17debb7f172f3b1fd1b9839521a366ed3a8213`
+- Latest APK: [`LiftGenie.apk`](https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/LiftGenie.apk) (also at `GymmerX.apk` for old links) (version 1.12.0, Android 8.0+)
+- SHA-256: `308981febdbf2dbbab3181f46e49b945aae16a98a53aa9bc440b779b3a64bfeb`
 - [Privacy Policy](https://abhishekgavande11.github.io/gymmerx-releases/privacy.html)
