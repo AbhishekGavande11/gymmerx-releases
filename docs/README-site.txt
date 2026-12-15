@@ -1,1 +1,1 @@
-# Website for GymmerX, served by GitHub Pages from /docs
+# Website for LiftGenie, served by GitHub Pages from /docs

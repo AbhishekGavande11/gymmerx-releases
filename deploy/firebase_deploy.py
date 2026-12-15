@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Publish docs/ to Firebase Hosting (project gymmerx-dc2b6) using the gcloud login of Cloud Shell.
-Usage: python3 deploy/firebase_deploy.py [site-id ...]   (first site id that can be used wins)"""
+Usage: python3 deploy/firebase_deploy.py [site-id ...]   (first site id that can be used wins)
+       python3 deploy/firebase_deploy.py --redirect https://liftgenie.web.app gymmerx
+         (old site: every page 301-forwards to the new address; only the Search Console file stays)"""
 import gzip, hashlib, json, os, subprocess, sys, urllib.request, urllib.error
 PROJECT = 'gymmerx-dc2b6'
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs')
@@ -26,13 +28,18 @@ def pick_site(ids):
         print('site', sid, 'not available:', r['_error'], r['_body'][:160])
     sys.exit('No site id could be used.')
 
-site = pick_site(sys.argv[1:] or ['gymmerx', 'gymmerx-app', 'gymmerxapp', 'get-gymmerx'])
+args = sys.argv[1:]
+redirect = None
+if args[:1] == ['--redirect']:
+    redirect = args[1].rstrip('/'); args = args[2:]
+site = pick_site(args or ['liftgenie', 'liftgenie-app', 'getliftgenie'])
 base = f'https://{site}.web.app'
 files = {}
 for d, _, names in os.walk(ROOT):
     for n in names:
         p = os.path.join(d, n); rel = '/' + os.path.relpath(p, ROOT).replace(os.sep, '/')
         if rel.startswith('/README') or rel == '/.nojekyll': continue
+        if redirect and not rel.startswith('/google'): continue
         b = open(p, 'rb').read()
         if n.endswith(('.html', '.xml', '.txt')):
             b = b.replace(b'https://abhishekgavande11.github.io/gymmerx-releases', base.encode())
@@ -41,7 +48,9 @@ for d, _, names in os.walk(ROOT):
         files[rel] = (hashlib.sha256(gz).hexdigest(), gz)
 v = call('POST', f'{API}sites/{site}/versions', {'config': {'headers': [
     {'glob': '/assets/**', 'headers': {'Cache-Control': 'public, max-age=604800'}},
-    {'glob': '/admin/**', 'headers': {'Cache-Control': 'no-cache', 'X-Robots-Tag': 'noindex, nofollow'}}]}})
+    {'glob': '/admin/**', 'headers': {'Cache-Control': 'no-cache', 'X-Robots-Tag': 'noindex, nofollow'}}]}
+    if not redirect else {'redirects': [{'regex': '^/(?P<p>(?:[^g]|g[^o]|go[^o]).*|g|go|)$',
+                                       'statusCode': 301, 'location': redirect + '/:p'}]}})
 if '_error' in v: sys.exit(f'create version failed: {v}')
 pf = call('POST', f"{API}{v['name']}:populateFiles", {'files': {k: h for k, (h, _) in files.items()}})
 if '_error' in pf: sys.exit(f'populate failed: {pf}')
@@ -55,4 +64,4 @@ f = call('PATCH', f"{API}{v['name']}?update_mask=status", {'status': 'FINALIZED'
 if '_error' in f: sys.exit(f'finalize failed: {f}')
 rel = call('POST', f"{API}sites/{site}/releases?versionName={v['name']}", {})
 if '_error' in rel: sys.exit(f'release failed: {rel}')
-print('\nLIVE: ' + base + '/\n')
+print('\nLIVE: ' + base + '/' + (' -> ' + redirect if redirect else '') + '\n')
