@@ -1,6 +1,6 @@
 # LiftGenie: how the whole system works
 
-Last updated: 15 December 2026 (app version 1.12.0).
+Last updated: 15 December 2026 (app version 1.13.0). The full technical handbook is the PDF "LiftGenie - How it is built".
 LiftGenie was called GymmerX until v1.12.0. Many technical names (repos, Firebase project, app ID, laptop folder) still say "gymmerx" on purpose: changing them would break logins, updates and saved data.
 
 ---
@@ -106,26 +106,20 @@ LiftGenie was called GymmerX until v1.12.0. Many technical names (repos, Firebas
 ## 5. How to deploy (step by step)
 
 ### A. Change only the website
-1. Edit files in `docs/` of gymmerx-releases (on GitHub "Edit" or on your PC) and push to `main`.
-2. Open https://shell.cloud.google.com (signed in with the Google account that owns Firebase).
-3. Run:
-   ```
-   rm -rf gx; git clone -q https://github.com/AbhishekGavande11/gymmerx-releases gx && python3 gx/deploy/firebase_deploy.py
-   ```
-4. Click **Authorize** if Google asks. It prints `LIVE: https://liftgenie.web.app/`.
+1. Edit files in `docs/` (GitHub's pencil icon is enough) and commit to `main`.
+2. The **Publish website** action (`.github/workflows/publish-website.yml`) publishes it by itself in about a minute. Check Actions for a green tick.
+   One-time setup: repository secret `FIREBASE_SERVICE_ACCOUNT` (see the handbook, section 12A).
+   Fallback without the secret: in Cloud Shell run
+   `rm -rf gx; git clone -q https://github.com/AbhishekGavande11/gymmerx-releases gx && python3 gx/deploy/firebase_deploy.py`
 
 ### B. Release a new app version
-1. Change the code in the gymmerx repo. Raise `version` in `package.json`, `APP_VERSION` and Android `versionCode` (+1).
-2. Push to `main`. GitHub Actions builds `LiftGenie-release-unsigned` (about 10 minutes).
-3. On the laptop: download that artifact, sign it with the key in `Desktop\GymmerX\Keys` (zipalign + apksigner).
-4. Save it as `Desktop\GymmerX\Releases\LiftGenie-vX.Y.Z.apk` and add a block to `VERSIONS.txt`.
-5. Install it on your phone and test.
-6. Website (standing rule: every update goes on the site):
-   copy the APK to gymmerx-releases root as **both** `LiftGenie.apk` and `GymmerX.apk`, update the version, size, SHA-256 and "What's new" in `docs/index.html` and `README.md`, push to `main`, then do step A.3.
+1. In the gymmerx repo raise the version in `package.json`, `src/lib/remote.ts` (APP_VERSION) and `android/app/build.gradle` (versionCode +1, versionName). Push to `main`.
+2. gymmerx → Actions → **Release APK** → Run workflow. It builds, signs, creates the GitHub Release and puts the APK on this site with the new version, size and SHA-256 (`deploy/new_release.py`). Secrets needed: see the handbook, section 12B and 12C.
+3. Rewrite the "What's new" part of `docs/index.html` by hand (standing rule: every update is explained on the site).
+4. Save a copy in `Desktop\GymmerX\Releases` and add a line to `VERSIONS.txt`.
 
 ### C. Update the admin dashboard
-1. In the gymmerx repo: `npm run admin:build` → produces `LiftGenie-Admin.html`.
-2. Copy it to gymmerx-releases `docs/admin/index.html`, push, then step A.3.
+Change `admin/` in the gymmerx repo and push to `main`. The **Publish admin dashboard** action builds it, copies it to `docs/admin/index.html` here, and the site publishes itself.
 
 ### D. Change database security rules
 1. Edit `firestore.rules` in the gymmerx repo.
@@ -153,4 +147,3 @@ Firebase console → Remote Config → edit `notice` or `daily_tip` → Publish.
 - Email Engine: authorise the Apps Script once (Run → Allow) if you want automatic welcome emails.
 - Add a support email address to the privacy page.
 - Play Store: needs a signed AAB, a closed test with 12 testers for 14 days, and the background-location declaration.
-- v1.12.0 is not tested on a phone yet.
