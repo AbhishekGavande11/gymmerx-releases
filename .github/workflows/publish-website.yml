@@ -1,0 +1,28 @@
+# Publishes the website (docs/) to Firebase Hosting: https://liftgenie.web.app
+# Runs by itself after every push to main that changes the site or the APK,
+# and can be started by hand: Actions > Publish website > Run workflow.
+# Needs one repository secret: FIREBASE_SERVICE_ACCOUNT (JSON key of a Google
+# service account with the roles "Firebase Hosting Admin" and "Service Usage Consumer").
+name: Publish website
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**', 'deploy/**', '*.apk', '.github/workflows/publish-website.yml']
+  workflow_dispatch:
+concurrency: { group: publish-website, cancel-in-progress: false }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the secret is set
+        env: { SA: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' }
+        run: |
+          if [ -z "$SA" ]; then
+            echo "::error::Secret FIREBASE_SERVICE_ACCOUNT is missing. See SYSTEM-GUIDE.md, section 'One-time setup'."
+            exit 1
+          fi
+      - uses: google-github-actions/auth@v2
+        with: { credentials_json: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' }
+      - uses: google-github-actions/setup-gcloud@v2
+      - run: python3 deploy/firebase_deploy.py
