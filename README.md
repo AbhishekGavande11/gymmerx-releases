@@ -4,6 +4,6 @@ Official download site for **LiftGenie**, the Android workout planner, live came
 
 **Download:** https://liftgenie.web.app/
 
-- Latest APK: [`LiftGenie.apk`](https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/LiftGenie.apk) (also at `GymmerX.apk` for old links) (version 1.13.0, Android 8.0+)
-- SHA-256: `ad0e41e1a3959cbdefa4b00b37ed18e8ff1004bc930425670277e405caba6dcb`
+- Latest APK: [`LiftGenie.apk`](https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/LiftGenie.apk) (also at `GymmerX.apk` for old links) (Android 8.0+)
+- SHA-256: `d1a321d8fe72b3c5ec2b3b2cd17bc7bb2b30ef1ef95e355c2b4efa9184fa4822`
 - [Privacy Policy](https://abhishekgavande11.github.io/gymmerx-releases/privacy.html)
