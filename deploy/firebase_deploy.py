@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish docs/ to Firebase Hosting (project gymmerx-dc2b6) using the gcloud login of Cloud Shell.
 Usage: python3 deploy/firebase_deploy.py [site-id ...]   (first site id that can be used wins)
-       python3 deploy/firebase_deploy.py --redirect https://liftgenie.web.app gymmerx
+       python3 deploy/firebase_deploy.py --redirect https://gymmerx.web.app liftgenie
          (old site: every page 301-forwards to the new address; only the Search Console file stays)"""
 import gzip, hashlib, json, os, subprocess, sys, urllib.request, urllib.error
 PROJECT = 'gymmerx-dc2b6'
@@ -32,7 +32,7 @@ args = sys.argv[1:]
 redirect = None
 if args[:1] == ['--redirect']:
     redirect = args[1].rstrip('/'); args = args[2:]
-site = pick_site(args or ['liftgenie', 'liftgenie-app', 'getliftgenie'])
+site = pick_site(args or ['gymmerx'])
 base = f'https://{site}.web.app'
 files = {}
 for d, _, names in os.walk(ROOT):

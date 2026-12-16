@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
-Sitemap: https://abhishekgavande11.github.io/gymmerx-releases/sitemap.xml
+Sitemap: https://gymmerx.web.app/sitemap.xml
