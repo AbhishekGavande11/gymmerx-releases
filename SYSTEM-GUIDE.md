@@ -1,6 +1,7 @@
 # LiftGenie: how the whole system works
 
-Last updated: 15 December 2026 (app version 1.13.0). The full technical handbook is the PDF "LiftGenie - How it is built".
+Last updated: 16 December 2026 (app Version 1). The full technical guidebook is the PDF "LiftGenie Guidebook".
+Versions are now plain numbers inside the app (Version 1, 2, 3...); the website shows no version number.
 LiftGenie was called GymmerX until v1.12.0. Many technical names (repos, Firebase project, app ID, laptop folder) still say "gymmerx" on purpose: changing them would break logins, updates and saved data.
 
 ---
@@ -113,8 +114,8 @@ LiftGenie was called GymmerX until v1.12.0. Many technical names (repos, Firebas
    `rm -rf gx; git clone -q https://github.com/AbhishekGavande11/gymmerx-releases gx && python3 gx/deploy/firebase_deploy.py`
 
 ### B. Release a new app version
-1. In the gymmerx repo raise the version in `package.json`, `src/lib/remote.ts` (APP_VERSION) and `android/app/build.gradle` (versionCode +1, versionName). Push to `main`.
-2. gymmerx → Actions → **Release APK** → Run workflow. It builds, signs, creates the GitHub Release and puts the APK on this site with the new version, size and SHA-256 (`deploy/new_release.py`). Secrets needed: see the handbook, section 12B and 12C.
+1. In the gymmerx repo set the next version: `src/lib/remote.ts` APP_VERSION = '2' and `android/app/build.gradle` versionName "2" with versionCode +1 (also `package.json` version 2.0.0). Push to `main`.
+2. gymmerx → Actions → **Release APK** → Run workflow. It builds, signs, creates the GitHub Release and puts the APK on this site with the new size and SHA-256 (`deploy/new_release.py`). Secrets needed: see the handbook, section 12B and 12C.
 3. Rewrite the "What's new" part of `docs/index.html` by hand (standing rule: every update is explained on the site).
 4. Save a copy in `Desktop\GymmerX\Releases` and add a line to `VERSIONS.txt`.
 
