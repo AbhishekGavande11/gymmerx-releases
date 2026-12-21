@@ -6,7 +6,7 @@
 <title>GymmerX – Workout Planner, AI Form Coach &amp; Diet Tracker for Android</title>
 <meta name="description" content="GymmerX is a free Android fitness app: gym or home workout plans for every age with realistic 3D exercise demos and alternatives, guided workouts, a live camera form coach that measures your form in degrees and inches, muscle map, smart logging with rest timer, expected results, GPS walk and run tracking, Indian meal plans in grams, drinks guide, voice rep counting, BMI and streaks. Download the APK.">
 <meta name="keywords" content="GymmerX, gym app, workout tracker, form coach, AI fitness app, pose correction, diet tracker, calorie counter, BMI, Android APK, India">
-<meta name="theme-color" content="#0c0d0f">
+<meta name="theme-color" content="#0b1512">
 <meta name="author" content="Abhishek Manoj Gavande">
 <link rel="canonical" href="https://gymmerx.web.app/">
 <link rel="icon" href="icon-32.png" sizes="32x32">
@@ -27,13 +27,13 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GymmerX","operatingSystem":"Android 8.0 or later","applicationCategory":"HealthApplication","fileSize":"30 MB","downloadUrl":"https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk","url":"https://gymmerx.web.app/","image":"https://gymmerx.web.app/icon-512.png","description":"Workout planner with exercise animations, live camera form coach, muscle map, voice rep counting, GPS walk and run tracking, Indian diet plans, BMI, water tracker, streaks and reminders.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Abhishek Manoj Gavande","jobTitle":"Owner & Founder of GymmerX"}}
 </script>
-<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Inter;src:url(assets/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Archivo;src:url(assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--bg:#0c0d0f;--bg2:#121417;--card:#16181c;--line:#24272d;--text:#f3f4f6;--muted:#9ca3af;--dim:#6b7280;--lime:#d6ff3d;--lime2:#b8e600;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:Archivo,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -247,6 +247,28 @@ summary:after{color:var(--muted);font-weight:200}
 .brand .gn{color:#d6ff3d}
 .shot3d{margin-top:28px;border-radius:18px;overflow:hidden;border:1px solid var(--line)}.shot3d img{display:block;width:100%;height:auto}
 .founder b{color:#e5e7eb;font-weight:600}
+/* ===== the app's look: deep green, wide Archivo headings, open sections under a rule ===== */
+:root{--bg:#0b1512;--bg2:#0f1c18;--card:#13211d;--line:rgba(214,240,228,.13);--text:#eef5f1;--muted:#a3b6ae;--dim:#7f948b;--r:20px}
+body{letter-spacing:0}
+h1,h2,.row h3,.brand,.btn{font-stretch:118%}
+h1{font-weight:800;letter-spacing:-.025em;line-height:1.04;font-size:clamp(34px,4.9vw,58px);text-wrap:balance}
+h1 .soft{color:#93a8a0}
+h2,.row h3{font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.8vw,44px)}
+.row h3{font-size:clamp(24px,2.9vw,34px)}
+.card h3,.nc h3,.hcard h3,.step h3{font-weight:750;letter-spacing:-.005em}
+.btn{font-weight:700;border-radius:14px}
+.eyebrow{text-transform:none;letter-spacing:0;font-size:15px;font-weight:600}
+.eyebrow:before{display:none}
+.tag{text-transform:none;letter-spacing:0;font-size:12px}
+.nav{background:rgba(11,21,18,.9)}
+.card,.hcard,.step,.nc{border-color:transparent}
+.nc .ic,.card .ic{border-color:var(--line)}
+.row{border-top:2px solid var(--text);padding-top:44px;margin-top:28px}
+.final .box{background:var(--card)}
+.coachvis{background:var(--card)}
+.phone{background:#22352f}
+.vis{align-items:flex-start}
 </style>
 </head>
 <body>
@@ -272,7 +294,7 @@ summary:after{color:var(--muted);font-weight:200}
 <section class="hero" id="download">
  <div class="wrap">
   <div>
-   <div class="pill"><i></i>New: real gym machines in 3D · Free for Android</div>
+   <div class="pill"><i></i>New: reminders you choose, and a brand-new look · Free for Android</div>
    <h1>Your personal gym coach.<br><span class="soft">Right in your pocket.</span></h1>
    <p class="lead">At the gym or at home, at any age. GymmerX tells you what to train today, shows you how, checks your form live with your camera, and tells you exactly what to eat and drink. Everything you need for a fitter, healthier body, free.</p>
    <div class="cta">
@@ -311,19 +333,18 @@ summary:after{color:var(--muted);font-weight:200}
  <div class="wrap">
   <div class="center rv">
    <div class="eyebrow">What's new</div>
-   <h2>Real machines, real muscles, a sharper coach</h2>
-   <p class="sub">The latest GymmerX shows every exercise on real gym machines with lifelike muscles, makes the AI Form Coach faster and more accurate, lets you look back at any day, and adds sleep tracking and a health score. Install it over your current app and all your data stays.</p>
+   <h2>It reminds you, shows you, and tells you why</h2>
+   <p class="sub">The latest GymmerX reminds you of the things you choose, breaks every exercise into clear steps, tells you why a rep didn’t count, and comes with a completely new design. Install it over your current app and all your data stays.</p>
   </div>
   <div class="newgrid">
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2"/></svg></div><h3>Look back at any day</h3><p>Tap any day on Today, this week or earlier, to see that day’s workout, sets and weights, calories, water, walking and sleep, and mark it followed or not.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg></div><h3>A sharper AI Form Coach</h3><p>Starts by itself the moment you are in position, counts every rep accurately, keeps tracking if you step out of view for a moment, gives fewer false warnings and has a faster mode for older phones.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div><h3>Realistic 3D muscles</h3><p>Working muscles show real muscle fibres and glow as they contract, with the muscle names under every exercise.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></div><h3>Real gym machines</h3><p>Cable stations with moving weight stacks, pec deck, chest press, leg extension, leg curl and a loaded leg press, so every guide looks like your gym.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></div><h3>Sleep tracker and health score</h3><p>Log your sleep or load it from your watch for a nightly score, sleep debt and the best bedtime, and see one health score for training, sleep, activity and water.</p></div>
-   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg></div><h3>Coach in your language</h3><p>The coach speaks Hindi, Marathi or Gujarati as well as English, counts your voice reps instantly, and your 3D body grows day by day as you train.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></div><h3>Reminders you choose</h3><p>Set your gym time for each day and get “It’s gym time” when it arrives. Add water, breakfast, lunch, dinner, protein after training, bedtime or a weekly weigh-in. Every one has its own on and off switch.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h4v-4h4v-4h4V6h4"/></svg></div><h3>Every exercise, step by step</h3><p>Tap Get set, Lower, Pause or Press to see only that part of the movement, with how many seconds it takes and where you should feel it.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v7M8 21l4-7 4 7M7 10h10"/></svg></div><h3>Corrected 3D figures</h3><p>All 63 exercises were checked from start to finish, for men and women, and the hands, feet, benches and cables now sit exactly where they should.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4m0 4h.01M10.3 3.9L2 18a2 2 0 001.7 3h16.6a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg></div><h3>Know why a rep didn’t count</h3><p>When a rep is too short, the Form Coach shows a clear note: what to do, and exactly how much further to go.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Your day on one line</h3><p>Meals, gym time and bedtime in order, ticked off as you log them, so you always know what comes next.</p></div>
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></div><h3>A look of its own</h3><p>A new design in dark and light. Your week is a barbell: every day you train puts a plate on the bar.</p></div>
   </div>
-  <div class="shot3d rv"><img src="assets/screens/v6strip.webp" alt="GymmerX day view and 3D guides on real gym machines: lat pulldown, leg press, pec deck and cable lateral raise" width="2832" height="716" loading="lazy"></div>
-  <div class="shot3d rv" style="max-width:720px;margin-left:auto;margin-right:auto"><img src="assets/screens/fibres.webp" alt="Close-up of realistic 3D muscle fibres during a squat and a bench press" width="1204" height="618" loading="lazy"></div>
+  <div class="shot3d rv"><img src="assets/screens/v7strip.webp" alt="GymmerX: your day, the reminders screen, a squat explained step by step and the new Today screen" width="2232" height="1169" loading="lazy"></div>
   <div class="center rv" style="margin-top:34px"><a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Get GymmerX free</a></div>
  </div>
 </section>
@@ -370,8 +391,8 @@ summary:after{color:var(--muted);font-weight:200}
    <div class="txt">
     <div class="eyebrow">Guided workouts</div>
     <h3>Clear demos and one exercise at a time</h3>
-    <p>Every exercise is demonstrated by a realistic 3D body on the real equipment, with the working muscles highlighted. Drag to see it from any side, and follow the <b>Start</b> and <b>Finish</b> positions and numbered steps, so anyone can understand how to do it. Press <b>Start this workout</b> and GymmerX guides you one exercise at a time: log your sets, rest with the timer, and see a summary with your new personal records at the end.</p>
-    <ul><li>3D demo with start and finish positions you can rotate</li><li>Today's target weight and reps on screen</li><li>Rest timer between sets</li><li>Workout summary with personal records</li></ul>
+    <p>Every exercise is demonstrated by a realistic 3D body on the real equipment, with the working muscles highlighted. Drag to see it from any side, and tap through the four steps of the movement, so anyone can understand how to do it. Press <b>Start this workout</b> and GymmerX guides you one exercise at a time: log your sets, rest with the timer, and see a summary with your new personal records at the end.</p>
+    <ul><li>3D demo in four steps you can rotate</li><li>Today's target weight and reps on screen</li><li>Rest timer between sets</li><li>Workout summary with personal records</li></ul>
    </div>
    <div class="vis"><div class="phone small"><img src="assets/screens/plan.webp" alt="Weekly plan with Start this workout" width="540" height="1169"></div><div class="phone"><img src="assets/screens/workout.webp" alt="Guided workout mode, one exercise at a time" width="540" height="1169"></div></div>
   </div>
@@ -392,7 +413,7 @@ summary:after{color:var(--muted);font-weight:200}
     <p>Place your phone on the floor, hold still for a second and the coach starts. GymmerX tracks your whole body in 3D, counts only full, proper reps, calls out each rep and speaks up when a mistake keeps repeating or could be unsafe. Start it from any exercise in your workout with <b>Track with AI camera</b>. It measures faults in real numbers: degrees for joint angles and inches for drift.</p>
     <ul><li>62 exercises supported, including timed planks and wall sits</li><li>Works with the front or back camera</li><li>Catches elbow drift, torso swing, knee cave, hip sag, uneven press, shallow depth and rushed tempo</li><li>Form score, range of motion, tempo and left/right balance after every set</li><li>Video is processed on your phone and never uploaded</li></ul>
    </div>
-   <div class="vis"><div class="phone small"><img src="assets/screens/aitrack.webp" alt="Track with AI camera button inside a guided workout" width="540" height="1169"></div><div class="phone"><img src="assets/screens/howto.webp" alt="3D exercise demonstration with start and finish positions" width="540" height="1169"></div></div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/aitrack.webp" alt="Track with AI camera button inside a guided workout" width="540" height="1169"></div><div class="phone"><img src="assets/screens/howto.webp" alt="3D exercise demonstration with four tappable steps" width="540" height="1169"></div></div>
   </div>
 
   <div class="row rv">
@@ -450,14 +471,14 @@ summary:after{color:var(--muted);font-weight:200}
     <div class="eyebrow">Body analysis</div>
     <h3>Know your numbers, set the right goal</h3>
     <p>Enter your height, weight and age once. GymmerX works out your BMI, healthy weight range, daily calories, protein target and how many weeks it should take to reach your goal.</p>
-    <ul><li>BMI with Asian cut-offs, BMR and maintenance calories</li><li>Goal: lose fat, gain weight or build muscle</li><li>Daily reminder at your chosen time, Monday to Saturday</li></ul>
+    <ul><li>BMI with Asian cut-offs, BMR and maintenance calories</li><li>Goal: lose fat, gain weight or build muscle</li><li>Your own gym time for every day of the week</li></ul>
    </div>
    <div class="vis"><div class="phone"><img src="assets/screens/profile.webp" alt="Profile screen with BMI and calorie targets" width="540" height="1169"></div></div>
   </div>
 
   <div class="grid">
    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg></div><h3>Streaks</h3><p>Build a habit you keep. Sunday rest never breaks your streak.</p></div>
-   <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></div><h3>Reminders</h3><p>A daily nudge at the time you choose, so you never skip a session.</p></div>
+   <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></div><h3>Reminders</h3><p>Gym time, water, meals, bedtime and weigh-in. Switch on only the ones you want, at your own times.</p></div>
    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M12 7v5l2 2"/></svg></div><h3>Smartwatch</h3><p>Sync steps, heart rate, sleep and workouts through Health Connect.</p></div>
    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7C9 7 6 10 6 14a6 6 0 0012 0c0-4-3-7-6-11.3z"/></svg></div><h3>Water tracker</h3><p>Tap to log each glass and hit your daily hydration goal.</p></div>
    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a6 6 0 00-12 0v4a6 6 0 0012 0zM12 20v2M8 22h8"/></svg></div><h3>Voice coaching</h3><p>Clear spoken cues during your set, so you can keep your eyes up.</p></div>
