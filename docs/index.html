@@ -144,7 +144,7 @@ footer a:hover{color:var(--text)}
 .disc{width:100%;font-size:12.5px;color:#565b64}
 /* what's new */
 .new{padding:80px 0 20px}
-.newgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.newgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.newgrid .nc:first-child{grid-column:1/-1}
 .nc{position:relative;padding:22px 22px 22px 70px;border-radius:18px;background:linear-gradient(180deg,rgba(214,255,61,.06),rgba(214,255,61,0) 60%),var(--card);border:1px solid var(--line)}
 .nc .ic{position:absolute;left:20px;top:22px;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--lime);color:#0c0d0f}
 .nc .ic svg{width:19px;height:19px}
@@ -333,6 +333,7 @@ h2{font-size:clamp(30px,4vw,48px)}
    <p class="sub">GymmerX now has a trainer you can talk to, in your own language, about any exercise, food or goal. It also learns how far you are: new to the gym, a few years in, or advanced, and shows what your body can become. Install it over your current app and all your data stays.</p>
   </div>
   <div class="newgrid">
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4.500"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg></div><h3>Your face on your 3D body</h3><p>Show your face to the camera once and the 3D figure takes it: your eyes, nose, lips, brows and beard, on Home and in every exercise. It is made on your phone; the photo is not kept or uploaded.</p></div>
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.900 5.100L19 10l-5.100 1.900L12 17l-1.900-5.100L5 10l5.100-1.900zM19 16l.8 2.200L22 19l-2.200.8L19 22l-.8-2.200L16 19l2.200-.8z"/></svg></div><h3>A trainer you can ask anything</h3><p>Exercises, food, creatine, sleep, how long to train, women’s and men’s health. Ask by typing or speaking in Hindi, Marathi, Tamil or any other Indian language. The trainer knows your plan, shows the move in 3D and makes your weekly chart.</p></div>
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6M12 20V9M19 20V4"/></svg></div><h3>Beginner, medium or advanced</h3><p>Tell us your level when you sign up and the whole app follows it. If you have trained for years, see how your body compares with what those years usually give, and find out why your shoulders or back stopped growing.</p></div>
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19c4 0 4-6 8-6s4-8 8-8"/><circle cx="4" cy="19" r="1.500"/><circle cx="20" cy="5" r="1.500"/></svg></div><h3>Your journey, week by week</h3><p>Your 3D body starts the way you are now and grows with your training. See yourself in 1, 3 and 6 months, in a year and at your goal, with one clear task for this week.</p></div>
@@ -340,7 +341,7 @@ h2{font-size:clamp(30px,4vw,48px)}
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 012-2h9a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2zM16 11l5-3v8l-5-3"/></svg></div><h3>Smooth streak videos with filters</h3><p>Film your streak story with an even picture and a zoom that glides. Pick one of 10 filters, watch it at once and share it to any app.</p></div>
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="10" height="12" rx="3"/><path d="M9 6l.6-3h4.800L15 6M9 18l.6 3h4.800L15 18"/></svg></div><h3>Watch data that arrives</h3><p>Steps, pulse, calories and sleep from your watch refresh by themselves. If a permission is missing, the app says which one and how to fix it.</p></div>
   </div>
-  <div class="shot3d rv"><img src="assets/screens/v11strip.webp" alt="GymmerX: the AI trainer answering with a 3D exercise, your rep beside the 3D model, your journey with your own body, and a streak story with filters" width="2232" height="1169" loading="lazy"></div>
+  <div class="shot3d rv"><img src="assets/screens/v11strip.webp" alt="GymmerX: your own face on the 3D figure, the AI trainer with a 3D exercise, your rep beside the 3D model, and your journey" width="2232" height="1169" loading="lazy"></div>
   <div class="center rv" style="margin-top:34px"><a class="btn btn-dl dl" href="https://github.com/AbhishekGavande11/gymmerx-releases/raw/main/GymmerX.apk" download="GymmerX.apk"><svg><use href="#android"/></svg>Get GymmerX free</a></div>
  </div>
 </section>
@@ -351,6 +352,16 @@ h2{font-size:clamp(30px,4vw,48px)}
    <div class="eyebrow">Everything you need</div>
    <h2>Everything you need, explained</h2>
    <p class="sub">Your workout plan, form coach, training log, diet planner and run tracker, all working together.</p>
+  </div>
+
+  <div class="row rv">
+   <div class="txt">
+    <div class="eyebrow">Your face <span class="tag">New</span></div>
+    <h3>The figure that trains is you</h3>
+    <p>Look at the front camera once. The app tells you to come closer or look straight, takes the picture by itself and shapes the 3D figure after your face. From then on you see yourself growing on Home and doing every exercise.</p>
+    <ul><li>Takes a few seconds, or choose a photo you already have</li><li>Pick your hair colour</li><li>Made on your phone: the photo is not kept or uploaded</li><li>Optional, and you can remove it any time</li></ul>
+   </div>
+   <div class="vis"><div class="phone small"><img src="assets/screens/home_now.webp" alt="Home with your own 3D body" width="540" height="1169" loading="lazy"></div><div class="phone"><img src="assets/screens/yourface.webp" alt="Your face: the 3D figure with the face of the user" width="540" height="1169" loading="lazy"></div></div>
   </div>
 
   <div class="row flip rv">
@@ -543,6 +554,7 @@ h2{font-size:clamp(30px,4vw,48px)}
    <details><summary>Is the trainer a real person?</summary><p>No, it is an AI trainer. Its answers are general guidance and do not replace a doctor. It needs internet for full answers and works for adults of 18 and over; without internet the app answers common questions itself. What is sent, and to whom, is in the <a class="lime" href="privacy.html">Privacy Policy</a>.</p></details>
    <details><summary>Does the coach count my reps?</summary><p>Yes. Open an exercise in Coach: the 3D figure shows it, explains each part and counts the set out loud at a steady pace, in English or one of 10 Indian languages. With the camera check, the phone counts the reps it sees and measures your form.</p></details>
    <details><summary>Are my streak story photos uploaded?</summary><p>No. The photo is taken and decorated on your phone. GymmerX does not keep it, and it goes only to the app you share it with.</p></details>
+   <details><summary>What happens to the photo of my face?</summary><p>It is used once, on your phone, to shape the 3D figure, and then discarded. GymmerX does not upload it, save it to your account or use it to identify you. The finished face of the figure stays only on your phone and you can remove it in the app.</p></details>
    <details><summary>Do my body photos get uploaded?</summary><p>No. The optional body photo is measured on your phone and stays on your phone. Only the estimates, such as body fat and measurements, are saved to your account, and you can delete the photos in the app at any time.</p></details>
    <details><summary>Does GymmerX track sleep?</summary><p>Yes. Log when you went to bed and woke up, or load it from your watch. GymmerX shows your sleep score, sleep cycles, weekly sleep debt and the best time to go to bed, and reminds you at bedtime.</p></details>
    <details><summary>Do I need internet?</summary><p>Workouts, the Form Coach, meal plans and the voice coach work without internet. You need internet to sign up, to back up your data and for the run map.</p></details>
