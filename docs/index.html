@@ -144,7 +144,7 @@ footer a:hover{color:var(--text)}
 .disc{width:100%;font-size:12.5px;color:#565b64}
 /* what's new */
 .new{padding:80px 0 20px}
-.newgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.newgrid .nc:first-child,.nc:last-child{grid-column:1/-1}
+.newgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.newgrid .nc:nth-child(-n+2),.newgrid .nc:last-child{grid-column:1/-1}
 .nc{position:relative;padding:22px 22px 22px 70px;border-radius:18px;background:linear-gradient(180deg,rgba(214,255,61,.06),rgba(214,255,61,0) 60%),var(--card);border:1px solid var(--line)}
 .nc .ic{position:absolute;left:20px;top:22px;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--lime);color:#0c0d0f}
 .nc .ic svg{width:19px;height:19px}
@@ -330,9 +330,10 @@ h2{font-size:clamp(30px,4vw,48px)}
   <div class="center rv">
    <div class="eyebrow">What's new</div>
    <h2>Ask it, show it, see it grow</h2>
-   <p class="sub">Streak stories now film smoothly and get their design afterwards, GymmerX AI answers at once and understands photos, your 3D body looks three years ahead, and the camera shows you clearly when a rep is right. Install it over your current app and all your data stays.</p>
+   <p class="sub">GymmerX AI is now protected against copied apps. Streak stories film smoothly and get their design afterwards, the AI answers at once and understands photos, your 3D body looks three years ahead, and the camera shows you clearly when a rep is right. Install it over your current app and all your data stays.</p>
   </div>
   <div class="newgrid">
+   <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.600-.7-8-4.500-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>GymmerX AI, now protected</h3><p>Before an online answer, your phone quietly shows that this is the real GymmerX app. That helps keep copied apps away from GymmerX AI. It runs by itself, and there is nothing for you to set up.</p></div>
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="3"/><path d="M15 10.500l6-3v9l-6-3z"/></svg></div><h3>Smoother streak stories</h3><p>Film your photo or video first, as clear and smooth as your camera, zoom included. Then add your streak design or a filter, change it as often as you like, or share it plain.</p></div>
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.900 5.100L19 10l-5.100 1.900L12 17l-1.900-5.100L5 10l5.100-1.900zM19 16l.8 2.200L22 19l-2.200.8L19 22l-.8-2.200L16 19l2.200-.8z"/></svg></div><h3>GymmerX AI answers at once</h3><p>Thousands of questions about exercises, food, supplements and recovery are answered the moment you ask, even offline. For everything else it writes the answer live, with your plan and your goal in mind. Type or talk in English, Hindi or another Indian language.</p></div>
    <div class="nc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 012-2h2l1.500-2h5L16 6h2a2 2 0 012 2v9a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><circle cx="12" cy="12.500" r="3.500"/></svg></div><h3>Photograph any machine</h3><p>New machine at the gym? Take a photo. GymmerX AI tells you what it is, how to set it up, the muscles it trains and the weight to start with, and shows the movement in 3D.</p></div>
@@ -548,7 +549,7 @@ h2{font-size:clamp(30px,4vw,48px)}
    <div class="step rv"><h3>Allow the install</h3><p>If Android says installing apps from this source is blocked, tap <b>Settings</b>, turn on <b>Allow from this source</b>, then go back.</p></div>
    <div class="step rv"><h3>Install &amp; sign up</h3><p>Tap <b>Install</b>, open GymmerX and create your free account with your email.</p></div>
   </div>
-  <div class="note rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><div>If Google Play Protect shows a warning, tap <b>More details</b> and then <b>Install anyway</b>. This appears for apps that are not from the Play Store yet. GymmerX is signed by its developer and updates install over the old version, keeping your data.<br><span style="display:block;margin-top:8px">SHA-256 <code>4805c442b4c723b48bd0bc818aeb104ebb370328ae6eb3c70679b3b250cfa6cf</code></span></div></div>
+  <div class="note rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><div>If Google Play Protect shows a warning, tap <b>More details</b> and then <b>Install anyway</b>. This appears for apps that are not from the Play Store yet. GymmerX is signed by its developer and updates install over the old version, keeping your data.<br><span style="display:block;margin-top:8px">SHA-256 <code>eba01011f12f0e83e8292886c111302831e8451f928c0490946186ab3f9179f0</code></span></div></div>
  </div>
 </section>
 
